@@ -1,0 +1,1 @@
+[More info on the Minecraft Wiki!](https://minecraft.gamepedia.com/Resource_pack)
